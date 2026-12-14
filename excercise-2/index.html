@@ -23,12 +23,23 @@
         output = document.getElementById("output");
 
         if (val1 < val2 && val1 != val2) {
-          output.textContent += "Is the First Number greater than second Number? False \n";
+          output.textContent +=
+            "Is the First Number greater than second Number? False\n";
           console.log("Is the First Number greater than second Number? False");
-          output.textContent += "Is the First Number less than second Number? True\n";
+          output.textContent +=
+            "Is the First Number less than second Number? True\n";
           console.log("Is the First Number less than second Number? True");
           output.textContent += "Are the 2 numbers equal? False\n";
           console.log("Are the 2 numbers equal? False");
+        } else if (val1 > val2) {
+          output.textContent = "First number is greater than second number";
+          console.log("First number is greater than second number");
+        } else if (val1 == val2) {
+          output.textContent = "First number is equal to second number";
+          console.log("First number is equal to second number");
+        } else if (val1 = "" || val2 == "") {
+          output.textContent = "Please enter a valid number";
+          console.log("Please enter a valid number");
         }
       }
     </script>
